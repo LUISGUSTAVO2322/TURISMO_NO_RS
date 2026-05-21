@@ -1,0 +1,36 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+h1{
+    font-size: 24px;
+    color: rgb(21, 1, 110);
+}
+
+body{
+    background: #f0f2f5;
+    font-family:Arial, Helvetica, sans-serif;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh
+}
+.textlabel{
+   margin:10px;
+   margin-bottom:5px;
+   font-weight: bold;
+   color: #333;
+}
+.campotexto{
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.campotexto:focus{
+    border-color: blue;
+    box-shadow:0,0,5px #4a90;
+}
